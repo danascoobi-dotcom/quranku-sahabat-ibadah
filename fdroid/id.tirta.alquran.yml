@@ -1,12 +1,12 @@
-# Draf metadata fdroiddata — ganti Repo/IssueTracker setelah repo publik dibuat,
-# lalu ajukan merge request "New App: id.tirta.alquran" ke
-# https://gitlab.com/fdroid/fdroiddata
 Categories:
   - Religion
 License: GPL-3.0-or-later
 AuthorName: Swardana Tirta Isfandi
 SourceCode: https://github.com/danascoobi-dotcom/quranku-sahabat-ibadah
 IssueTracker: https://github.com/danascoobi-dotcom/quranku-sahabat-ibadah/issues
+
+AntiFeatures:
+  - NonFreeNet
 
 RepoType: git
 Repo: https://github.com/danascoobi-dotcom/quranku-sahabat-ibadah.git
