@@ -1,0 +1,16 @@
+Quranku Sahabat Ibadah adalah aplikasi Al-Qur'an Bahasa Indonesia yang bisa dipakai tanpa internet.
+
+Fitur:
+* 114 surat: teks Arab, latin, dan terjemahan Bahasa Indonesia, tersimpan di HP
+* Arti kata per kata: sentuh ayat untuk belajar
+* Pencarian ayat dan penanda terakhir dibaca
+* Jadwal sholat dihitung di HP dari lokasi GPS, arah kiblat, kalender Hijriah
+* Adzan otomatis berbunyi saat waktu sholat tiba, walau aplikasi tertutup
+* Tuntunan sholat bergambar beserta bacaan dan penjelasan gerakannya
+* Dzikir setelah sholat langkah demi langkah, tasbih digital, dan tahlil lengkap
+* Doa harian dan surat-surat pendek
+* Mode gelap, tombol besar, tulisan Bahasa Indonesia yang jelas
+
+Catatan: suara tilawah per ayat/per surat diputar dari internet, jadi perlu data/Wi-Fi saat mendengarkan. Semua teks bisa dibaca offline.
+
+Tanpa iklan, tanpa pelacak. Dibuat oleh Swardana Tirta Isfandi.

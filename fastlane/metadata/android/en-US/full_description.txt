@@ -1,0 +1,16 @@
+Quranku Sahabat Ibadah is an Indonesian Qur'an app that works offline.
+
+Features:
+* All 114 surahs: Arabic text, transliteration, and Indonesian translation stored on the phone
+* Word-by-word meanings: tap a verse to learn
+* Verse search and last-read bookmark
+* Prayer times calculated on-device from GPS, qibla direction, Hijri calendar
+* Automatic adhan at prayer time, even when the app is closed
+* Illustrated prayer guide with recitations and explanations
+* Step-by-step dhikr after prayer, digital tasbih, and full tahlil
+* Daily duas and short surahs
+* Dark mode, large buttons, clear Indonesian labels
+
+Note: recitation audio per verse/surah streams from the internet. All text works offline.
+
+No ads, no trackers. Made by Swardana Tirta Isfandi.
